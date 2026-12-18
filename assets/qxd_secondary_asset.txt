@@ -1,0 +1,3 @@
+QxD Secondary Asset
+Target: QxD
+Notes: Secondary specification / reference payload staged alongside qxd.msix.
